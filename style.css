@@ -34,6 +34,7 @@ input, select{
 
 button {
     margin-bottom: 10px;
+    margin-top: 15px;
     height: 100px;
     width: 100%;
     padding: 10px;
@@ -48,4 +49,10 @@ button {
 
 button:hover {
     background-color: #ff0000;
+}
+
+body {
+    background-image: url(assets/17300118-icone-de-seringa-em-estilo-simples-injetar-ilustracaoial-de-agulha-em-fundo-branco-isolado-conceito-de-negocio-de-padrao-sem-emenda-de-dose-de-droga-vetor.jpg);
+    
+    
 }
