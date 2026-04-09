@@ -7,3 +7,45 @@ nav {
     text-decoration:dotted;
     font-family: 'Times New Roman', Times, serif;
 }
+
+#formSangue {
+    background-color: rgb(238, 210, 210);
+    padding: 25px;
+    width: 500px;
+    border-radius: 25px;
+    margin: 25px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+input, select{
+    width: 101%;
+    padding: 8px;
+    margin: 8px 0 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+button {
+    margin-bottom: 10px;
+    height: 100px;
+    width: 100%;
+    padding: 10px;
+    background-color: #4e2727;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff0000;
+}
